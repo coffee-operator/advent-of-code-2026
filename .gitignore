@@ -1,5 +1,5 @@
 # Common tooling
 .calva/
 .clj-kondo/
-.cpcaches
+.cpcache/
 .lsp/
