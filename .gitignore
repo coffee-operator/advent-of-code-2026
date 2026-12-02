@@ -1,4 +1,5 @@
-.lsp/
-.clj-kondo/
+# Common tooling
 .calva/
+.clj-kondo/
 .cpcaches
+.lsp/
