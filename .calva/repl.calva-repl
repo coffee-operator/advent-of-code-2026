@@ -171,3 +171,112 @@ clj꞉day1.soln꞉> 
 
 (println total-product)
 clj꞉day1.soln꞉> 
+(def soln (find-product-of-top-3-occurring-numbers "src/day1/input.txt"))
+(println soln)
+
+clj꞉day1.soln꞉> 
+(defn find-product-of-top-3-occurring-numbers [input-path]
+  (let [input-file-to-list (str/split-lines (slurp input-path))
+        map-number-freqs (frequencies input-file-to-list)
+        top-3-frequencies (take 3 (sort-by val > map-number-freqs))
+        top-3-numbers (mapv parse-long (vec (keys top-3-frequencies)))
+        total-product (reduce * top-3-numbers)]
+    total-product))
+
+(def soln (find-product-of-top-3-occurring-numbers "src/day1/input.txt"))
+(println soln)
+
+clj꞉day1.soln꞉> 
+(println total-product)
+clj꞉day1.soln꞉> 
+(println soln)
+clj꞉day1.soln꞉> 
+(defn find-product-of-top-3-occurring-numbers
+  "Takes a path to a newline-delimited series of numbers,
+   finds the three numbers with the highest frequencies,
+   and returns the product of those numbers."
+  [input-path]
+  (let [vector-nums (str/split-lines (slurp input-path))
+        map-freqs (frequencies vector-nums)
+        top-3-freqs (take 3 (sort-by val > map-freqs))
+        top-3-nums (mapv parse-long ((keys top-3-freqs)))]
+    (reduce * top-3-nums)))
+
+(def soln (find-product-of-top-3-occurring-numbers "src/day1/input.txt"))
+(println soln)
+clj꞉day1.soln꞉> 
+(defn find-product-of-top-3-occurring-numbers
+  "Takes a path to a newline-delimited series of numbers,
+   finds the three numbers with the highest frequencies,
+   and returns the product of those numbers."
+  [input-path] 
+  (let [vector-nums (str/split-lines (slurp input-path))
+        map-freqs (frequencies vector-nums)
+        top-3-freqs (take 3 (sort-by val > map-freqs))
+        top-3-nums (mapv parse-long ((keys top-3-freqs)))
+        total-product (reduce * top-3-nums)]
+    total-product))
+
+(def soln (find-product-of-top-3-occurring-numbers "src/day1/input.txt"))
+(println soln)
+clj꞉day1.soln꞉> 
+(defn find-product-of-top-3-occurring-numbers
+  "Takes a path to a new-l series of numbers,
+   finds the three numbers with the highest frequencies,
+   and returns the product of those numbers."
+  [input-path] 
+  (let [vector-nums (str/split-lines (slurp input-path))
+        map-freqs (frequencies vector-nums)
+        top-3-freqs (take 3 (sort-by val > map-freqs))
+        top-3-nums (mapv parse-long ((keys top-3-freqs)))
+        total-product (reduce * top-3-nums)]
+    total-product))
+
+(def soln (find-product-of-top-3-occurring-numbers "src/day1/input.txt"))
+(println soln)
+clj꞉day1.soln꞉> 
+(defn find-product-of-top-3-occurring-numbers
+  "Takes a path to a new-l series of numbers,
+   finds the three numbers with the highest frequencies,
+   and returns the product of those numbers."
+  [input-path] 
+  (let [vector-nums (str/split-lines (slurp input-path))
+        map-freqs (frequencies vector-nums)
+        top-3-freqs (take 3 (sort-by val > map-freqs))
+        top-3-nums (mapv parse-long ((keys top-3-freqs)))
+        total-product (reduce * top-3-nums)]
+    total-product))
+
+(def soln (find-product-of-top-3-occurring-numbers "src/day1/input.txt"))
+(println soln)
+
+clj꞉day1.soln꞉> 
+(defn find-product-of-top-3-occurring-numbers
+  "Takes a path to a tab-delimited series of numbers,
+   finds the three numbers with the highest frequencies,
+   and returns the product of those numbers."
+  [input-path] 
+  (let [vector-nums (str/split-lines (slurp input-path))
+        map-freqs (frequencies vector-nums)
+        top-3-freqs (take 3 (sort-by val > map-freqs))
+        top-3-nums (mapv parse-long (vec (keys top-3-freqs)))
+        total-product (reduce * top-3-nums)]
+    total-product))
+
+(def soln (find-product-of-top-3-occurring-numbers "src/day1/input.txt"))
+(println soln)
+clj꞉day1.soln꞉> 
+(defn find-product-of-top-3-occurring-numbers
+  "Takes a path to a tab-delimited series of numbers,
+   finds the three numbers with the highest frequencies,
+   and returns the product of those numbers."
+  [input-path] 
+  (let [lines (str/split-lines (slurp input-path))
+        freqs (frequencies lines)
+        top-3-freqs (take 3 (sort-by val > freqs))
+        top-3-nums (mapv parse-long (keys top-3-freqs))]
+    (reduce * top-3-nums)))
+
+(def soln (find-product-of-top-3-occurring-numbers "src/day1/input.txt"))
+(println soln)
+clj꞉day1.soln꞉> 
